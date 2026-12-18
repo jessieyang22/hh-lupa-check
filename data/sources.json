@@ -1,0 +1,22 @@
+{
+  "hh_main_2023.csv": {
+    "url": "https://data.cms.gov/sites/default/files/2025-08/1d04af0f-9173-47b0-b5f8-26df7722247c/RY_2025_RY_25_PAC_PUF_HH_2023_main_final_unformatted.csv",
+    "bytes": 2476031,
+    "sha256": "39a7b5ae410c36db6409c0a4825ee45ea31417683d54dae11686d66ea7ea1b0e"
+  },
+  "hh_main_2024.csv": {
+    "url": "https://data.cms.gov/sites/default/files/2026-07/839da318-d963-435c-8709-35c5820c50a4/RY26_PACPUF_HH_2024_main_S.csv",
+    "bytes": 2509600,
+    "sha256": "8635d4f242c0dd8a8127925d489174f9d53da94ae49748150189e89733bfc7d2"
+  },
+  "hh_supp_2023.csv": {
+    "url": "https://data.cms.gov/sites/default/files/2025-08/dbc948b4-2ec8-4766-866c-ea979c1efb0b/RY_2025_RY_25_PAC_PUF_HH_2023_SUPP.csv",
+    "bytes": 40409474,
+    "sha256": "31d8dd7b0b6aca689ccc4c6db646ffed3d796171ef4565735b6c46a214bd450b"
+  },
+  "hh_supp_2024.csv": {
+    "url": "https://data.cms.gov/sites/default/files/2026-07/d017d4b1-8473-4cd5-b992-4e6b4c544ff9/RY26_PACPUF_HH_2024_supp_S.csv",
+    "bytes": 39469526,
+    "sha256": "589105b131a315cfe6a79ab4b6ae97d884304c18f16279e70cd71e355b602819"
+  }
+}

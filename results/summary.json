@@ -1,0 +1,78 @@
+{
+  "min_periods": 1000,
+  "2023": {
+    "national_periods": 8248545,
+    "national_lupa": 567015,
+    "national_lupa_rate": 0.06874121435962342,
+    "national_pay_per_period": 1905.4987514767756,
+    "agencies_all": 8466,
+    "agencies_lupa_suppressed": 2605,
+    "agencies_lupa_suppressed_pct": 0.30770139381053624,
+    "agencies_analyzed": 2328,
+    "analyzed_periods": 5936758,
+    "analyzed_share_of_periods": 0.7197339652023478,
+    "analyzed_suppressed_filled": 55,
+    "analyzed_lupa_rate": 0.07482863542694515,
+    "raw_rate_p10": 0.02575635886704589,
+    "raw_rate_p50": 0.0706711273581401,
+    "raw_rate_p90": 0.11180111062539018,
+    "casemix_r2": 0.5619807578977558,
+    "gap_p10": -0.02660654780136563,
+    "gap_p90": 0.027536875819345195
+  },
+  "2024": {
+    "national_periods": 8115791,
+    "national_lupa": 560786,
+    "national_lupa_rate": 0.06909813227077928,
+    "national_pay_per_period": 1934.4637318777677,
+    "agencies_all": 8609,
+    "agencies_lupa_suppressed": 2711,
+    "agencies_lupa_suppressed_pct": 0.3149030084794982,
+    "agencies_analyzed": 2250,
+    "analyzed_periods": 5746394,
+    "analyzed_share_of_periods": 0.7080510082134939,
+    "analyzed_suppressed_filled": 50,
+    "analyzed_lupa_rate": 0.07597442848506385,
+    "raw_rate_p10": 0.026026831952356295,
+    "raw_rate_p50": 0.07247263573454661,
+    "raw_rate_p90": 0.1130316517683509,
+    "casemix_r2": 0.5475724937083262,
+    "gap_p10": -0.0275590890840591,
+    "gap_p90": 0.028290398321814667
+  },
+  "r2_2023_model_on_2024": 0.5374905414646514,
+  "persistence_raw": {
+    "n_agencies": 2075,
+    "corr": 0.9145794089129108,
+    "corr_weighted": 0.9226652750593953,
+    "slope": 0.924359173980905,
+    "top_quintile_stays_top": 0.7108433734939759,
+    "top_quintile_falls_to_bottom_two": 0.0
+  },
+  "persistence_gap": {
+    "n_agencies": 2075,
+    "corr": 0.8101005080769988,
+    "corr_weighted": 0.833079033989341,
+    "slope": 0.8451555913948499,
+    "top_quintile_stays_top": 0.6650602409638554,
+    "top_quintile_falls_to_bottom_two": 0.03614457831325301
+  },
+  "noise_only": {
+    "corr_mean": -0.0018834291154008293,
+    "corr_p99": 0.06137505617441654,
+    "top_stays_mean": 0.2211566265060241
+  },
+  "persistent_top": {
+    "agencies": 276,
+    "periods_2024": 758697,
+    "excess_lupa_periods_2024": 25302.94705998263,
+    "median_gap_2024_pts": 3.247133048320663
+  },
+  "ny_2024": {
+    "agencies": 54.0,
+    "periods": 299769.0,
+    "lupa_rate": 0.09989692062888424,
+    "expected_rate": 0.0936803733551359,
+    "gap_pts": 0.6216547273748332
+  }
+}
